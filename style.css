@@ -1,0 +1,319 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: white;
+}
+header{
+    background-color: rgb(49, 49, 173);
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-around;
+}
+h1{
+    margin: 15px;
+}
+video {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+}
+
+
+
+.avva {
+    display: flex;
+    justify-content: space-between;
+    height: 70px;
+    align-items: center;
+}
+
+.ollov {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.ollov a {
+    text-decoration: none;
+    background-color: teal;
+    padding: 8px 25px;
+    border-radius: 10px;
+    color: white;
+}
+
+#home {
+    width: 100%;
+    min-height: 100vh;
+    background: url("./minimumu.jpeg") no-repeat center / cover;
+}
+
+.wrapper {
+    min-height: 80vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.left {
+    color: rgb(151, 139, 207);
+}
+
+.ks {
+    font-size: 39px;
+}
+
+.ms {
+    background: linear-gradient(to right, #00f5a0, #00d9f5, #0066ff, #7b3cff);
+    background-clip: text;
+    color: transparent;
+}
+
+.left p {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.right img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.tugma {
+    background: linear-gradient(120deg, #00f5a0, #00d9f5, #0066ff, #7b2cff);
+    border: none;
+    width: 200px;
+    height: 50px;
+    font-size: large;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#family {
+    padding: 50px 0;
+    min-height: 600px;
+}
+
+.text1 {
+    text-align: center;
+    padding: 30px;
+}
+
+.text1 h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.text1 p {
+    font-size: 18px;
+}
+
+.pro {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.flip-card {
+    width: 250px;
+    height: 330px;
+    perspective: 1000px;
+}
+
+.flip-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-front,
+.flip-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    backface-visibility: hidden;
+    overflow: hidden;
+}
+
+.flip-front {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+    background-size: cover;
+}
+
+.flip-front h1 {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 23px;
+    text-align: center;
+}
+
+.dada {
+    background-image: url("./Портрет\ мужчины\ в\ чёрном\ на\ белом\ фоне.png");
+}
+
+.ona {
+    background-image: url("./photo_2026-12-06_10-18-44.jpg");
+}
+
+.singil {
+    background-image: url("./photo_2026-12-06_10-23-16.jpg");
+}
+
+.men {
+    background-image: url("./photo_2026-08-07_08-40-21.jpg");
+}
+
+.flip-back {
+    background-color: teal;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    gap: 15px;
+}
+
+.flip-back h1 {
+    font-size: 23px;
+}
+
+.flip-back p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+#family{
+    width: 100%;
+    height: 100%;
+}
+.mening{
+    margin: 0px 640px;
+}
+#guruhim {
+    width: 100%;
+    min-height: 100vh;
+    padding: 80px 5%;
+}
+
+.group-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.group-title h1 {
+    font-size: 42px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.group-title p {
+    font-size: 18px;
+    color: #aaa;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.card {
+    background: rgba(10, 20, 45, 0.85);
+    border: 1px solid rgba(0, 140, 255, 0.5);
+    border-radius: 20px;
+    min-height: 550px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: 0.4s;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    border-color: #00d9ff;
+    box-shadow: 0 10px 30px rgba(0, 120, 255, 0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.card:hover img {
+    transform: scale(1.04);
+}
+
+.card h2 {
+    color: #00d9ff;
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+.card p {
+    color: white;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.card span {
+    margin-top: 18px;
+    background: linear-gradient(90deg, #0066ff, #00d9ff);
+    padding: 9px 25px;
+    border-radius: 20px;
+    color: white;
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .group-title h1 {
+        font-size: 30px;
+    }
+}
